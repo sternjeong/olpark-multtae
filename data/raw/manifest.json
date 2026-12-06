@@ -124,10 +124,10 @@
   {
    "id": "15164156",
    "file": "15164156/15164156_1.csv",
-   "sha256": "5a657a990df35555fa38234712e9b9f0876bde38bb4bf73077b6f4c539700332",
-   "bytes": 27596,
-   "rows": 699,
-   "fetched_at": "2026-11-15T10:07:16+09:00",
+   "sha256": "645e826d1c0647dc9eccec812bde39be7ea36f58a6eda39a74aa611188584276",
+   "bytes": 25000,
+   "rows": 705,
+   "fetched_at": "2026-12-07T08:46:30+09:00",
    "via": "portal",
    "url": "https://www.data.go.kr/data/15164156/fileData.do"
   }
